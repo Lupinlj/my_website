@@ -1,0 +1,32 @@
+/* Basic styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #f0f0f0;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Add this to existing CSS */
+nav {
+  background-color: lightblue;  /* Changed from gray to blue */
+}
+
+main {
+  background-color: #fff0f5;    /* Added light pink background */
+  border: 1px dashed gray;      /* Simple border */
+}
+
+footer {
+  background-color: #f0f0f0;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
